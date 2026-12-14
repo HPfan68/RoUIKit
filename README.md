@@ -1,5 +1,5 @@
 # RoUIKit
-A small dependency-free Luau library for Roblox interfaces. Initial release candidate; Roblox Studio runtime testing is still required.
+A small dependency-free Luau library for Roblox interfaces.
 
 ## Installation
 Create a ModuleScript named `RoUIKit` in ReplicatedStorage and paste `src/init.lua` into it. Add a LocalScript to StarterPlayerScripts and paste `examples/Demo.client.lua`. Press Play.
